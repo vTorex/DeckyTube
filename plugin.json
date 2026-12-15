@@ -1,0 +1,20 @@
+{
+  "name": "DeckyTube",
+  "author": "Turki",
+  "flags": [
+    "debug",
+    "_main"
+  ],
+  "api_version": 1,
+  "publish": {
+    "tags": [
+      "youtube",
+      "video",
+      "music",
+      "overlay",
+      "pip"
+    ],
+    "description": "Watch or listen to YouTube in a floating window over your game. Home feed from your own account (import login from Firefox), search, video/audio-only toggle, ad-free playback, touch drag/resize, left/right tab navigation and full controller controls.",
+    "image": null
+  }
+}
