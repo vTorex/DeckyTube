@@ -1,0 +1,20 @@
+{
+  "name": "deckytube",
+  "version": "1.0.0",
+  "description": "YouTube floating player for Decky Loader with video/audio toggle",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.2",
+    "@decky/ui": "^4.9.0",
+    "@types/react": "^18.3.3",
+    "rollup": "^4.18.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "@decky/api": "^1.1.2",
+    "react-icons": "^5.2.1"
+  }
+}
